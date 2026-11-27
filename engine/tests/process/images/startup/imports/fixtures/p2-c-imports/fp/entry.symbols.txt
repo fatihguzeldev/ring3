@@ -1,3 +1,0 @@
-         U __imp__GetLastError@0
-         U __imp__SetLastError@4
-         U _ring3_reduce

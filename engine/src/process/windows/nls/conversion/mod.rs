@@ -1,2 +1,0 @@
-mod codepages;
-mod strings;

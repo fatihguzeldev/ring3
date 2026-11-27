@@ -1,2 +1,0 @@
-mod information;
-mod names;
